@@ -1,0 +1,7 @@
+| Chức năng                                 | HTTP Method | URL             |
+| ----------------------------------------- | ----------- | --------------- |
+| Lấy danh sách toàn bộ bác sĩ              | `GET`       | `/doctors`      |
+| Lấy thông tin chi tiết một bác sĩ theo ID | `GET`       | `/doctors/{id}` |
+| Thêm mới một bác sĩ                       | `POST`      | `/doctors`      |
+| Cập nhật thông tin bác sĩ                 | `PUT`       | `/doctors/{id}` |
+| Xóa bác sĩ khỏi hệ thống                  | `DELETE`    | `/doctors/{id}` |
